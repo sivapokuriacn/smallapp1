@@ -1,0 +1,15 @@
+{
+  "_comment": "EXAMPLE. Copy to .mcp.json, delete this _comment line, replace every TBD, then run /mcp to authorise. Never put a token in this file: use ${ENV_VAR} and set the variable on your machine. Shared with the team if committed, so commit only if the servers are approved for everyone.",
+  "mcpServers": {
+    "confluence": {
+      "type": "http",
+      "url": "TBD",
+      "headers": { "Authorization": "Bearer ${TBD_CONFLUENCE_TOKEN_ENV_VAR}" }
+    },
+    "sharepoint": {
+      "type": "http",
+      "url": "TBD",
+      "headers": { "Authorization": "Bearer ${TBD_SHAREPOINT_TOKEN_ENV_VAR}" }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Suggested starting point. Claude Code does not load this file. Merge the permissions you want into .claude/settings.json, then delete this file. Review each line against your own policy.",
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(./gradlew build:*)",
+      "Bash(./gradlew test:*)",
+      "Bash(npm test:*)",
+      "Bash(npm run lint:*)",
+      "Bash(npm run typecheck:*)"
+    ]
+  }
+}
