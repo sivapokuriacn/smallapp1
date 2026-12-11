@@ -9,6 +9,7 @@ Run the stages in order for each feature. Every agent reads the previous stage's
 | 3 | Design | architect | spec, existing code | `docs/design/<feature>.md` | "Design <feature>. Give two or more alternatives and the cost you accept." |
 | 4 | Threat model | security-engineer | design, spec | `docs/security/<feature>.md` | "Threat-model the <feature> design." |
 | 5 | Plan | planner | spec, design, security | `docs/stories/<feature>.md` | "Break <feature> into stories by track." |
+| 5b | Publish (optional) | planner | `docs/stories/<feature>.md` | GitHub issues, `docs/stories/<feature>-issues.md` | "Publish the <feature> stories to GitHub. Show me the dry run first." |
 | 6 | Build | engineer | one story, spec | code, tests, `docs/build/<feature>.md` | "Implement story S1 of <feature>." |
 | 7 | Review | reviewer, security-engineer | the diff, story, spec | verdict in the reply, findings in `docs/security/` | "Review the current diff against story S1 of <feature>." |
 | 8 | Test | qa-engineer | spec, stories, build note | tests, `docs/test-reports/<feature>.md` | "Test <feature> against its acceptance criteria." |
