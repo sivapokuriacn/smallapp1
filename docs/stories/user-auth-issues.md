@@ -62,6 +62,6 @@ Known gap: the token used could create issues but not attach labels (HTTP 403 on
 
 ## Release steps
 
-| RS1-RS9 checklist | #47 | https://github.com/sivapokuriacn/smallapp1/issues/47 |
-
+| Item | Issue | URL |
 |---|---|---|
+| RS1-RS9 checklist | #47 | https://github.com/sivapokuriacn/smallapp1/issues/47 |
