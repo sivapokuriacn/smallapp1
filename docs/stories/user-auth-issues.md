@@ -2,7 +2,7 @@
 
 Published to https://github.com/sivapokuriacn/smallapp1 from `docs/stories/user-auth.md` (v1.2). Source of truth for story content stays in that file.
 
-Labels: epics carry `epic`; stories carry one `track:` and one `risk:` label; the release-steps issue carries `release-step`. Applied after the first publish, because the first token could not edit issues.
+Labels: epics carry `type:epic`; stories carry `type:story`, one `track:` and one `risk:` label (GitHub's native Type field is unavailable on personal-account repos); the release-steps issue carries `release-step`. Applied after the first publish, because the first token could not edit issues.
 
 ## Epics
 
