@@ -2,7 +2,7 @@
 
 Published to https://github.com/sivapokuriacn/smallapp1 from `docs/stories/user-auth.md` (v1.2). Source of truth for story content stays in that file.
 
-Known gap: the token used could create issues but not attach labels (HTTP 403 on label calls), so the issues have no labels. Epic, track, size and risk are written in each issue body. Labels exist in the repo (epic, release-step, track:*, risk:*) and can be applied later.
+Labels: epics carry `epic`; stories carry one `track:` and one `risk:` label; the release-steps issue carries `release-step`. Applied after the first publish, because the first token could not edit issues.
 
 ## Epics
 
